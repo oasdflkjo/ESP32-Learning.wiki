@@ -15,7 +15,7 @@
     
     ![Untitled](images/00/3.png)
 
-1. Wiring and coding
+5. Wiring and coding
 
     ![Untitled](images/00/4.png)
 
@@ -61,14 +61,15 @@ void loop()
 
     Add a 10μF electrolytic capacitor between EN and ground. This will "automate" button pressing while writing sketches to the board.
 
-1. Write the program
+7. Write the program
 
     ![Untitled](images/00/write.PNG)
     
+8. Open serial monitor
 
-1. Open serial monitor
+
     ![Untitled](images/00/7.png)
-    
+
 - Baud rate needs to be changed to whatever we chose in the code. 
 
 - 115200 in this case
