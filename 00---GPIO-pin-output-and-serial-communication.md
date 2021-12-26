@@ -9,7 +9,8 @@
     [https://www.arduino.cc/en/software](https://www.arduino.cc/en/software)
 
 3. Go to preferences and add this line to "Additional Boards Manager URLs".
-[https://dl.espressif.com/dl/package_esp32_index.json](https://dl.espressif.com/dl/package_esp32_index.json)
+
+    [https://dl.espressif.com/dl/package_esp32_index.json](https://dl.espressif.com/dl/package_esp32_index.json)
 
 4. Then select ESP32 Dev Module as a Board.    
     
