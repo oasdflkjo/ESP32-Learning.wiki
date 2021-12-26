@@ -1,5 +1,3 @@
-# Documentation on learning AZdelivery ESP32
-
 Devboard documents 
 
 [*Espressif ESP32 Dev Module*](https://docs.platformio.org/en/latest/boards/espressif32/esp32dev.html#id1)
