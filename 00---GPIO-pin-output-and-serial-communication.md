@@ -8,19 +8,12 @@
 
     [https://www.arduino.cc/en/software](https://www.arduino.cc/en/software)
 
-1. Go to preferences and add this line to "Additional Boards Manager URLs".
+3. Go to preferences and add this line to "Additional Boards Manager URLs".
 [https://dl.espressif.com/dl/package_esp32_index.json](https://dl.espressif.com/dl/package_esp32_index.json)
 
-1. Then select ESP32 Dev Module as a Board.    
+4. Then select ESP32 Dev Module as a Board.    
     
-    
- 
-
     ![Untitled](images/00/3.png)
-
-
-
-    
 
 1. Wiring and coding
 
@@ -70,7 +63,7 @@ void loop()
 
 1. Write the program
 
-    ![Untitled](images/00/write.png)
+    ![Untitled](images/00/write.PNG)
     
 
 1. Open serial monitor
